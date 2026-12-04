@@ -1,0 +1,59 @@
+{
+  "name": "beybe 𐙚 | Beah Angela De Vera",
+  "contactName": "Beah Angela De Vera",
+  "role": "let the good times roll",
+  "bio": "",
+  "avatar": "./images/BeahAngelaDevera_Profile.jpg",
+  "phone": "+639948682468",
+  "phone2": "",
+  "email": "dvbeahangela01@gmail.com",
+  "branding": {
+    "tagline": "Traveler | Financial Advisor",
+    "accent": "#D4D4D8",
+    "initials": "BA",
+    "verified": false
+  },
+  "quickActions": ["instagram", "facebook", "tiktok", "call", "email", "share"],
+  "links": [
+    {
+      "label": "Instagram",
+      "subtitle": "@dxvrbeah_",
+      "href": "https://www.instagram.com/dxvrbeah_?jplx=ZW9jaDIxNzk2aDEz&utm_source=qr",
+      "icon": "instagram"
+    },
+    {
+      "label": "Facebook / Messenger",
+      "subtitle": "Beah Angela De Vera",
+      "href": "https://www.facebook.com/share/19vGef9sPt/?mibextid=wwXIfr",
+      "icon": "facebook"
+    },
+    {
+      "label": "TikTok",
+      "subtitle": "@onlybeybeee",
+      "href": "https://www.tiktok.com/@onlybeybeee?_r=1&_t=ZS-9BwUljaFklG",
+      "icon": "tiktok"
+    },
+    {
+      "label": "Spotify",
+      "subtitle": "Listen on Spotify",
+      "href": "https://open.spotify.com/user/21we7xw7vhdxbesezrz2tuptq?si=3bUnHKaLRmy0P7SXQd7HqA&utm_source=copy-link",
+      "icon": "spotify"
+    },
+    {
+      "label": "Email",
+      "subtitle": "dvbeahangela01@gmail.com",
+      "href": "mailto:dvbeahangela01@gmail.com",
+      "copy": "dvbeahangela01@gmail.com",
+      "icon": "mail"
+    },
+    {
+      "label": "Mobile",
+      "subtitle": "0994 868 2468",
+      "href": "tel:+639948682468",
+      "copy": "09948682468",
+      "icon": "phone"
+    }
+  ],
+  "gallery": [ "./images/BeahAngelaDevera1.jpg", "./images/BeahAngelaDevera2.jpg", "./images/BeahAngelaDevera3.jpg", "./images/BeahAngelaDevera4.jpg" ]
+
+}
