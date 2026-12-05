@@ -5,7 +5,7 @@
   --muted:     #a1a1aa;
   --dim:       #71717a;
 
-  --accent:    #d4d4d8;
+  --accent:    #f4b6c2;
   --accent-ink:#0a0a0b;
 
   --glass:     rgba(255, 255, 255, .045);
@@ -60,6 +60,7 @@ a { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transpar
 .ic { width: 20px; height: 20px; flex: none; display: block; }
 
 /* ── ambient glow ─────────────────────────────────────────── */
+/* 2. Slightly warmer blush ambient glow at the top */
 .glow {
   position: fixed;
   inset: -20% -20% auto -20%;
@@ -70,10 +71,10 @@ a { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transpar
   transition: opacity 1.2s var(--ease);
   background:
     radial-gradient(60% 55% at 50% 0%,
-      color-mix(in srgb, var(--accent) 14%, transparent) 0%,
+      color-mix(in srgb, var(--accent) 20%, transparent) 0%,
       transparent 70%),
     radial-gradient(40% 40% at 82% 18%,
-      color-mix(in srgb, var(--accent) 6%, transparent) 0%,
+      color-mix(in srgb, var(--accent) 10%, transparent) 0%,
       transparent 72%);
   filter: blur(6px);
 }
@@ -546,14 +547,22 @@ main {
 .btn--block { width: 100%; }
 .btn--icon { flex: none; width: 54px; padding: 0; }
 
+/* 3. Subtle pink-tinted sheen on the Save Contact button */
 .btn--primary {
   flex: 1;
   position: relative;
   color: #f7f7f6;
-  background: linear-gradient(180deg, rgba(255,255,255,.16), rgba(255,255,255,.07));
-  border-color: rgba(255,255,255,.20);
-  box-shadow: 0 1px 0 rgba(255,255,255,.22) inset, 0 14px 30px -18px rgba(0,0,0,.9);
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--accent) 22%, rgba(255,255,255,.10)),
+    rgba(255,255,255,.06)
+  );
+  border-color: color-mix(in srgb, var(--accent) 34%, rgba(255,255,255,.16));
+  box-shadow: 0 1px 0 color-mix(in srgb, var(--accent) 30%, rgba(255,255,255,.2)) inset, 0 14px 30px -18px rgba(0,0,0,.9);
   overflow: hidden;
+}
+.btn--primary:hover {
+  border-color: color-mix(in srgb, var(--accent) 52%, rgba(255,255,255,.24));
 }
 .btn--primary:hover { border-color: rgba(255,255,255,.32); }
 
